@@ -1,0 +1,21 @@
+# Local development
+tmp/
+.env
+
+# Linter caches
+.rumdl_cache/
+
+# Claude Code
+.claude/worktrees/
+.claude/settings.local.json
+
+# Vale synced packages
+.vale/*
+!.vale/aitells-dev/
+!.vale/config/
+.vale/config/*
+!.vale/config/scripts/
+.vale/config/scripts/*
+!.vale/config/vocabularies/
+.vale/config/vocabularies/*
+!.vale/config/vocabularies/aitells-dev/

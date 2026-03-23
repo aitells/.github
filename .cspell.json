@@ -1,0 +1,23 @@
+{
+  "language": "en",
+  "ignorePaths": [
+    "**/*.d.ts",
+    "**/*.log",
+    ".astro/**/*",
+    ".claude/worktrees/**/*",
+    ".rumdl_cache/**/*",
+    ".vale/**/*",
+    "dist/**/*",
+    "node_modules/**/*",
+    "lighthouse-report*",
+    "pnpm-lock.yaml"
+  ],
+  "dictionaryDefinitions": [
+    {
+      "name": "aitells",
+      "path": "../aitells-dev/aitells-words.txt",
+      "addWords": true
+    }
+  ],
+  "dictionaries": ["aitells"]
+}

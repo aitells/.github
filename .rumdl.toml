@@ -1,0 +1,25 @@
+[global]
+disable = [
+  "MD013", # Line length
+  "MD033", # Inline HTML
+]
+respect_gitignore = true
+exclude = [".git", ".vale", "tmp"]
+
+[MD003]
+style = "atx"
+
+[MD004]
+style = "dash"
+
+[MD025]
+front_matter_title = ""
+
+[MD046]
+style = "fenced"
+
+[MD048]
+style = "backtick"
+
+[per-file-flavor]
+"**/*.mdx" = "mdx"
